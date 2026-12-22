@@ -1,0 +1,19 @@
+{
+  "name": "djy",
+  "version": "1.1.6",
+  "private": true,
+  "type": "module",
+  "description": "Browser-DJY Computer Use for Chrome and Edge via CLI and stdio MCP.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js dev/tabs.test.mjs",
+    "cli": "node src/cli.js",
+    "mcp": "node src/mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.5.0",
+    "zod": "4.6.7"
+  }
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Browser-DJY</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;width:336px;color:#142340;background:#fff;font:14px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+header{display:flex;align-items:center;gap:11px;padding:18px 18px 15px;border-bottom:1px solid #e7ecf4}
+h1{margin:0;font-size:18px;line-height:1.25;letter-spacing:-.5px}
+small{color:#56657e;font-size:12px}#version{margin-left:auto;font-variant-numeric:tabular-nums}
+main{padding:16px 18px 18px}
+p{margin:0}#status{color:#354561}#status[data-state=on]{color:#08715b}#status[data-state=error]{color:#b52435}
+button{display:block;font:inherit;border-radius:8px;width:100%;padding:10px}
+button{background:#154bd2;border:0;color:white;cursor:pointer;margin-top:15px;font-weight:600}
+button:hover{background:#123caa}button:disabled{opacity:.55}
+#off{background:#a33434}.hint{color:#56657e;font-size:12px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+<img src="icons/48.png" width="36" height="36" alt="">
+<div><h1>Browser-DJY</h1><small>Computer Use · Chrome</small></div>
+<small id="version"></small>
+</header>
+<main>
+<p id="count" aria-live="polite"></p>
+<p id="status" role="status">Checking the current tab...</p>
+<button hidden id="on">Connect current tab</button>
+<button hidden id="unlock">Release current tab lease</button>
+<button hidden id="off">Disconnect current tab</button>
+<button hidden id="retry">Check local runtime again</button>
+<button id="toggle">Pause automatic connection</button>
+<p class="hint">Local agents can open and control requested HTTP(S) pages. Charts and local previews are discovered automatically. Pause with Alt+Shift+Y if assigned. Pausing disconnects controlled tabs.</p>
+</main>
+<script src="popup.js"></script>
+</body>
+</html>

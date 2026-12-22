@@ -1,0 +1,3 @@
+[mcp_servers.djy]
+command = 'D:\Tools\Browser-DJY-1.1.6\python\python.exe'
+args = ['-B', '-X', 'utf8', 'D:\Tools\Browser-DJY-1.1.6\djy.py', '--cli-mcp']

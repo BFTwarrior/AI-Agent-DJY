@@ -1,0 +1,3 @@
+Browser-DJY 1.1.4
+
+Extract this ZIP and retain the directory. Run install.cmd (Windows) or node install-unix.js (Linux/macOS) from the Main package first. Enable developer mode in chrome extensions and load the folder containing manifest.json. Use the Main package INSTALL.md for setup, session ownership, release and troubleshooting.
