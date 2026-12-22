@@ -1,0 +1,83 @@
+{
+  "comparison": "Single local run: five moves with five captures vs five moves with one final capture. No model latency.",
+  "nodePassed": 61,
+  "slots": [
+    {
+      "textVerified": true,
+      "browser": "edge",
+      "product": "Edg/159.0.4402.55",
+      "dpr": 1,
+      "targets": 25,
+      "drag": true,
+      "restored": true,
+      "animated": true,
+      "separateMs": 327,
+      "sequenceMs": 93,
+      "backgroundInput": true,
+      "minimizedInput": true,
+      "overlaysAfter100Moves": 1,
+      "jsHeapBytesAfterGC": {
+        "background": [
+          666924,
+          711956
+        ],
+        "minimized": [
+          675204,
+          721872
+        ]
+      }
+    },
+    {
+      "textVerified": true,
+      "browser": "chrome",
+      "product": "Chrome/159.0.8154.110",
+      "dpr": 1,
+      "targets": 25,
+      "drag": true,
+      "restored": true,
+      "animated": true,
+      "separateMs": 317,
+      "sequenceMs": 85,
+      "backgroundInput": true,
+      "minimizedInput": true,
+      "overlaysAfter100Moves": 1,
+      "jsHeapBytesAfterGC": {
+        "background": [
+          666820,
+          711776
+        ],
+        "minimized": [
+          675092,
+          721232
+        ]
+      }
+    }
+  ],
+  "unverified": [
+    "installed extensions",
+    "embedded hosts",
+    "125% and 150%",
+    "custom OS themes",
+    "real Codex hook delivery",
+    "long-run memory and process RSS"
+  ],
+  "nativeIsolation": "PASS ownership race, no duplicate, reconnect, CLI/MCP, release and expiry",
+  "slotNote": "Cursor timings and heap pairs below are historical 1.1.2 reference data. See soak for 1.1.3.",
+  "previousCursorVersion": "1.1.2",
+  "version": "1.1.3",
+  "lifecycleSimulationMs": {
+    "Interrupt": 891,
+    "Stop": 781,
+    "SessionEnd": 860
+  },
+  "soak": {
+    "edgeMs": 1806163,
+    "chromeMs": 1806087,
+    "mode": "Minimized dedicated slots. Initial window occluded. Requested lifecycle freeze before idle. Original background input title and PNG verified. Two pages remained. No claim of continuous OS suspension.",
+    "eventVerifiedRepeat": {
+      "edgeMs": 1806150,
+      "chromeMs": 1806138,
+      "checks": "Freeze count exceeded resume count after idle, then resume count increased after input. Verified original target, title, PNG response, two tabs and minimized window."
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "manifest_version": 3,
+  "name": "Browser-DJY",
+  "description": "Browser-DJY controls requested HTTP(S) pages with a visible pointer and per-conversation leases.",
+  "version": "1.1.4",
+  "commands": {
+    "pause-control": {
+      "suggested_key": { "default": "Alt+Shift+Y" },
+      "description": "Pause Browser-DJY in this profile"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "debugger",
+    "nativeMessaging",
+    "storage"
+  ],
+  "background": {
+    "service_worker": "worker.js",
+    "type": "module"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Browser-DJY",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png",
+      "48": "icons/48.png",
+      "128": "icons/128.png"
+    }
+  },
+  "short_name": "Browser-DJY",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4BEPh+sr/dBlDfUv4UiAYbiVvk1nvcdP+xHqpYmObX/2aO76t5oB9E+56Dss9fDNt5bzbXsnuAss+plU9zp5xfFk8wChvXS8i+7R9KVHaf93GuYLq99/GTpV7piQDjHudbUubQZMj213G46duH1srpVGByIHuOavVEme3RvyhsVtHYktDi+FD7BrkNVcn15PvBbG8hdgoPbItV+uU/60DgQkTr1XPPdmRtp9/odNDCFLrj2M/tFoCSK+ehTDVsO3ujgOoAbngo02N4xQt/4HnSpXym4yBRKozG54izssfl720mJuFxRQ6A4voc4OhHvIPNHO1H5/lSzpOmZ+M5NpLQIDAQAB",
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}

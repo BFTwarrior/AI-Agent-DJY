@@ -1,0 +1,37 @@
+# Runtime, installation state and bundled environments
+/node_modules/
+/runtime/
+/logs/
+/python/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Compiled and portable binaries (delivered through Releases; rebuild the host with dev/build.ps1)
+/bin/node.exe
+/DJY.Host.exe
+
+# Release archives and large bundles
+*.zip
+*.7z
+*.tar.gz
+*.xmind
+
+# Private state and secrets
+.env
+.env.*
+!.env.example
+config.json
+secrets/
+*.key
+*.pem
+*.token
+.token-cache.json
+*.sqlite
+*.db
+*.log
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini

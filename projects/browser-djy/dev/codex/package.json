@@ -1,0 +1,7 @@
+{
+  "name": "djy-codex",
+  "version": "1.1.6",
+  "type": "module",
+  "private": true,
+  "main": "runtime/codex.js"
+}
